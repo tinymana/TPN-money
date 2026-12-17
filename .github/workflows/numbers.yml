@@ -1,22 +1,11 @@
-# Puts the latest official numbers on the website every weekday evening, New York time. Costs nothing and needs no keys.
-name: Today's numbers
-on:
-  schedule: [{ cron: "40 22 * * 1-5" }]
-  workflow_dispatch:
-  push: { branches: [main], paths: [tools/site.py, show/markets.py, .github/workflows/numbers.yml] }
-permissions: { contents: write }
-concurrency: numbers
+name: probe
+on: { push: { branches: [probe] } }
 jobs:
-  numbers:
+  p:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python tools/site.py numbers
-      - run: python tools/site.py check
       - run: |
-          git config user.name "Goldberg's Billions"
-          git config user.email "actions@users.noreply.github.com"
-          git add site/market.json
-          git diff --cached --quiet || (git commit -m "Today's numbers" && git pull --rebase && git push)
+          for ua in "Tiny Mana Studios TPN-money tinymana@users.noreply.github.com" "Tiny Mana Studios tinymana@users.noreply.github.com" "Tiny Mana Studios (thepuppet.network)" "Tiny Mana Studios"; do
+            for u in https://www.sec.gov/files/company_tickers.json https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json https://www.sec.gov/news/pressreleases.rss; do
+              for enc in identity "gzip, deflate"; do echo "RESULT $(curl -s -o /tmp/o -w '%{http_code} %{size_download}' -A "$ua" -H "Accept-Encoding: $enc" "$u") | $enc | $ua | $u"; sleep .3; done; done; done
+          head -c 600 /tmp/o | strings | head -5
