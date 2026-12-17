@@ -4,8 +4,8 @@ const hash = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul
 export const panelAt = (seg, t) => { let r = null; for (const c of seg.cues) { if (c.s > t) break; if (c.do === 'show') { const [n, m] = c.arg.split(' '); r = { name: n, p: seg.panels[n], at: c.s, mode: m || 'wall' } } if (c.do === 'hide') r = null } return r }
 /** D: { dense: types you read, route(type, mode, seg) -> camera or {cam, full}, solo: [[camera, share]...], style(seg) -> 'news' | 'story' | '', side: camera that shows host and screen } */
 export function direct(seg, D) {
-  const out = [], L = seg.lines.filter(l => l.who !== 'do'), me = D.id; let rank = -1
-  const cut = (s, cam, o = {}) => { if (cam && typeof cam === 'object') { o = { ...cam, ...o }; cam = cam.cam } s = Math.max(0, +s.toFixed(2)); const p = out.at(-1), pri = o.pri || 0; if (p && s - p.s < (pri > 1 ? .6 : 1.5)) { if (pri >= rank) out.pop(); else return } else if (p && p.cam === cam && !!p.full === !!o.full && pri < 1) return; out.push({ s, cam, ...o }); rank = pri }
+  const out = [], L = seg.lines.filter(l => l.who !== 'do'), me = D.id; let rank = -1, busy = false                     // busy: something's in the host's hands, so the camera stays wide enough to see it
+  const cut = (s, cam, o = {}) => { if (cam && typeof cam === 'object') { o = { ...cam, ...o }; cam = cam.cam } if (busy && cam === 'close') cam = 'main'; s = Math.max(0, +s.toFixed(2)); const p = out.at(-1), pri = o.pri || 0; if (p && s - p.s < (pri > 1 ? .6 : 1.5)) { if (pri >= rank) out.pop(); else return } else if (p && p.cam === cam && !!p.full === !!o.full && pri < 1) return; out.push({ s, cam, ...o }); rank = pri }
   if (seg.kind === 'opening') return [{ s: 0, e: seg.drop, cam: 'wide', full: 'opening' }, { s: seg.drop, e: seg.drop + 3.4, cam: 'wide', full: 'logo' }, { s: seg.drop + 3.4, e: seg.dur, cam: 'push', full: 'ending' }]
   const style = D.style?.(seg) || '', hot = style === 'news', story = style === 'story'; if (seg.lead > 1) cut(0, 'wide', { full: 'card' }); cut(Math.max(0, seg.lead - .25), hot || seg.grave ? 'host' : seg.kind === 'welcome' ? 'push' : story ? 'story' : 'main', { pri: 1 })
   const E = [...L.map((l, i) => ({ at: l.s, l, i })), ...seg.cues.map(c => ({ at: c.s, c }))].sort((a, b) => a.at - b.at), SOLO = story ? D.solo.map(([c, n]) => [c === 'main' ? 'story' : c, n]) : D.solo; let prev = '', P = null, seen = 0, held = null
@@ -15,7 +15,7 @@ export function direct(seg, D) {
       if (c.do === 'show') { P = panelAt(seg, c.s + .01); seen = c.s; const full = P.mode === 'full'; if (full) { const n = L.find(l => l.s >= c.s - .05); cut(c.s, side(), { full: 'panel', pri: 2 }); const q = n ? Math.min(Math.max(n.e - c.s, 3.4), D.linger?.(P.p.type) || 7) : 4; if (!D.dense[P.p.type]) cut(c.s + q, D.after?.(P.p.type) || 'host', { pri: 1 }) } else cut(c.s, D.route(P.p.type, P.mode, seg), { pri: 2 }) }
       else if (c.do === 'hide') { P = null; if (out.at(-1).full === 'panel' || D.screens[out.at(-1).cam]) cut(c.s + .05, r < .6 ? 'host' : 'main', { pri: 1 }) }
       else if (c.do === 'cam') { cut(c.s, c.arg, { pri: 2 }); held = c.arg === 'auto' ? null : c.s }
-      else if (c.do === 'prop' && D.prop?.(c.arg)) cut(c.s + .1, D.prop(c.arg), { pri: 2 })
+      else if (c.do === 'prop' && (busy = !!D.hands?.(c.arg), D.prop?.(c.arg))) cut(c.s + .1, D.prop(c.arg), { pri: 2 })
       else if (c.do === 'beat' && +c.arg >= .9 && P?.mode !== 'full') cut(Math.max(out.at(-1).s + 1.5, c.s + .04), +c.arg >= 1.1 ? 'close' : 'host', { pri: 1 })
       prev = c.do; continue }
     const l = e.l, r = hash(seg.id + e.i), d = l.e - l.s, at = l.s - .12, last = out.at(-1); if (l.who !== me) continue
