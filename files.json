@@ -8,7 +8,7 @@
 "show/program.py": "f9277e069a7724bd07fbb8b14683c0dab2a36aa8",
 "show/script.py": "5d74d08ebb787428f20012c96f130180c1c350d6",
 "show/server.py": "7e2a56c97000a353819a135540526d1bc0a08462",
-"show/settings.py": "bb98eba8f65a178cb893f9be9ff3d4147b62db86",
+"show/settings.py": "0e4fe486c81d5593b1b30e0cf3efa0b709d7eca2",
 "show/viewers.py": "7e5e06ef6a1735295e2c7e2616822068a152e828",
 "show/voice.py": "3d7540e70989cb1d42c60372735bb555a3b8e10b",
 "show/voice_worker.py": "ecdff08cc4ea2e42373fd9f2611209df01ed0552",
@@ -90,5 +90,5 @@
 "episodes/shelf/weekend-library.txt": "3ee77806749ac2fc0ef3eaa3f7c46365d00b42a8",
 "episodes/shelf/weekend-supermarket.txt": "aabfa6df950889d4d8973330a32dfb6f8d4d90e3",
 "episodes/shelf/weekend-yardsale.txt": "efbe79d65e483718d14bcd1317acf11bb8a220cb",
-"settings.json": "3f83f97fc0d34f700c9bcd3f006f82258e283f3c"
+"settings.json": "88a94551f89a5fd5b91e5de25bd12dd9e1fb6c7a"
 }

@@ -32,7 +32,7 @@ It shares the voices Your Weather Live already installed. Run it again any time 
 | Barry Explains | 10 plain-English explainers, with the sums checked |
 | The penthouse, the weekend and the small hours | pure comedy. The weekend ones only run at weekends, and the night ones only at night |
 
-With a Claude key he gets up to 20 new parts a day, for at most $1 a day. Viewers ask him things with `!ask` in the YouTube chat.
+New disasters and explainers are written in the Claude app and arrive with updates. The Claude key is only for answering viewers, with Haiku, for at most 25 cents a day. They ask him things with `!ask` in the YouTube chat.
 
 ## Where the numbers come from
 
