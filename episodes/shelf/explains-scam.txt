@@ -1,0 +1,14 @@
+kind: explains
+title: Nobody calls you first
+panel l = list | It's a scam if | They called you | It has to be today | You mustn't tell anybody | They want gift cards, crypto or a wire | It's guaranteed
+BARRY (stern; look=cam; act=lean): Barry Explains. I'm not going to be funny for a minute. I'm going to try.
+BARRY (plain; look=cam): I know people with more money than sense, and I know people with more sense than money, and I've seen both of them get robbed over the telephone. So this is the list.
+* show l full
+BARRY (plain; look=board): They called you. Your bank doesn't ring up and ask for your password. The tax people don't ring up and shout.
+BARRY (stern; look=board): It has to be today. Real things can wait till Thursday. If it can't wait till Thursday, it isn't real.
+BARRY (stern; look=board): You mustn't tell anybody. That's the one. That's the big one. Anybody who says, don't tell your family, is the person your family needs to hear about.
+BARRY (plain; look=board): They want gift cards, or crypto, or a wire. No office in the world takes payment in gift cards.
+BARRY (plain; look=board): And it's guaranteed. Nothing's guaranteed. I've got a guarantee on my toaster, and it's eleven pages of no.
+* hide
+BARRY (warm; look=cam): So you hang up. It isn't rude. You hang up, you find the real number yourself, and you call them.
+BARRY (tender; look=cam): And if it's already happened, tell somebody today. Your bank, and the police. It happens to clever people. They're professionals. It's their whole job.

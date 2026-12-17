@@ -1,0 +1,10 @@
+kind: night
+title: Advice from the eleventh floor
+BARRY (tender; look=cam; std=satire): There's a woman who cleans the offices downstairs, nights. Mrs. Alvarez. I met her because I got off on the wrong floor. I'd pressed other.
+BARRY (plain; look=cam; std=satire): She looks at me, in the robe. And she says, you're him. I said, I'm him. She said, you look tired. Nobody's said that to me in years. They say, you look marvelous.
+* beat .8
+BARRY (warm; look=cam; std=satire): So I sat down on somebody's desk, and we talked. She's put three kids through school. I said, how'd you do it? What's your strategy? She laughed so much she had to put the mop down.
+BARRY (tender; look=cam; std=satire): She said, I paid me first. She said, every week, before anybody else got a penny, a little bit went in the envelope. It didn't matter how little. Some weeks it was two dollars. But I was always first in the line.
+* beat 1
+BARRY (warm; look=cam; act=steeple): I've got eleven advisors. I've had them all to lunch. Nobody's ever said it better than that. Pay yourself first. Even when it's two dollars.
+BARRY (dry; look=cam; std=satire): I offered her a job. She said, I've got one. She's a very good judge of these things.

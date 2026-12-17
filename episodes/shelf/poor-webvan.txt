@@ -1,0 +1,14 @@
+kind: poor
+title: Groceries, too soon
+source: Wikipedia: Webvan | https://en.wikipedia.org/wiki/Webvan
+panel t = timeline | Webvan | 1996: Founded | June 1999: First deliveries, near San Francisco | Nov 1999: Sells shares to the public | July 2001: Bankrupt
+BARRY (disbelief; look=cam; std=satire): You can have groceries brought to you? I thought that was just how they came.
+BARRY (plain; look=cam; std=fact): Nineteen ninety-nine. You go on your computer, you click on some eggs, and a man in a van brings you the eggs, inside half an hour of when you asked. People loved it.
+* show t
+BARRY (plain; look=board; std=fact): It was called Webvan. And they didn't build one warehouse and see how it went. They built enormous ones, full of robots and conveyor belts, and they signed up to spend a billion dollars on more.
+BARRY (plain; look=board; std=fact): The trouble was, groceries make about two cents on the dollar, and vans don't run on pennies.
+BARRY (grave; look=board; std=fact): By July of two thousand and one, it was bankrupt, and around two thousand people were out of a job.
+* hide
+BARRY (warm; look=cam; act=steeple): And here's what gets me. They were right! Look outside! There's a van! They were right, and they were twenty years early, and they spent it all in two.
+BARRY (warm; look=cam): Being early and being wrong look exactly the same on the day.
+BARRY (dry; look=cam; std=satire): I'm never early. I'm never late either. They start when I get there.

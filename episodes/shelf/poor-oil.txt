@@ -1,0 +1,16 @@
+kind: poor
+title: The oil that was mostly water
+source: Wikipedia: Salad oil scandal | https://en.wikipedia.org/wiki/Salad_oil_scandal
+panel c = card | The great salad oil swindle, 1963 | What lenders saw: Tanks full of soybean oil | What was in them: Water, with a little oil on top | Why it worked: Oil floats | Who got burned: American Express, and dozens more
+BARRY (laugh; look=cam; std=satire): This one's about salad. Stay with me.
+BARRY (plain; look=cam; std=fact): New Jersey, nineteen sixty-three. There's a company with enormous tanks, full of soybean oil. And you can borrow money against that. The bank says, show me the oil. So the inspectors climb up, and they dip a stick in, and it comes up covered in oil. Beautiful. Here's your money.
+* beat .7
+BARRY (whisper; look=cam; act=lean; std=fact): Oil floats on water.
+* beat 1.3
+* show c
+BARRY (excited; look=board; std=fact): The tanks were full of water! There was a bit of oil on the top! And some of the tanks were joined up with pipes, so they could pump the same oil around to whichever one was being looked at!
+BARRY (plain; look=board; std=fact): When it fell apart, there was more than a hundred million dollars' worth of oil that had never existed. American Express had vouched for a lot of it, and its shares dropped by half.
+* hide
+BARRY (plain; look=cam; std=fact): And there was a young fella in Omaha who looked at that, and thought, people are still going to use their American Express cards. So he bought a big piece of it, cheap. His name was Warren Buffett.
+BARRY (warm; look=cam; act=steeple): So there's your lesson, and it isn't about oil. If you only ever check the top, you'll only ever know about the top.
+BARRY (dry; look=cam; std=satire): I had my soup checked. It's soup all the way down.

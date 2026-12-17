@@ -1,0 +1,10 @@
+kind: tour
+title: An elevator with two buttons
+BARRY (warm; look=cam; std=satire): This is my elevator. It's got two buttons. One says home. The other one says other.
+BARRY (dry; look=cam; act=glasses; std=satire): I've never pressed other. I've heard it goes down.
+BARRY (plain; look=cam; act=gesture; std=satire): People say to me, Barry, how did you get to the top? I say, I was dropped off. My father owned the building. I started on thirty, and I worked my way up to thirty-four.
+* sfx rimshot
+* beat .8
+BARRY (warm; look=cam; std=satire): There's a fella called Phil, at the bottom. He does the doors. We've spoken on the telephone every morning for twenty-two years. He tells me if it's raining. I tell him if it's going to. I can see it coming, from up here.
+BARRY (tender; look=cam; std=satire): I sent him a watch at Christmas. He sent me back a photograph of the sidewalk. It said, so you know. It's the nicest thing I own. It isn't in the drawer. It's on the desk.
+BARRY (warm; look=cam; act=steeple): You can't see the street from the top floor. That's what it costs. Nobody tells you that when they're selling you the floor.

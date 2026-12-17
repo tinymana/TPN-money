@@ -1,0 +1,9 @@
+kind: tour
+title: The portrait
+BARRY (dry; look=cam; std=satire): That's me, over there, behind the camera. You can't see it. It's an oil painting. I'm on a horse. I've never been on a horse. They used a ladder, and they painted round it.
+BARRY (plain; look=cam; act=tie; std=satire): The artist said, how do you want to look? I said, like I'm thinking about somebody else's problems. He said, have you got a photograph of that? We had to stage it.
+* beat .9
+BARRY (warm; look=cam; std=satire): It took eleven sittings. You know what he told me, at the end? He said, Mr. Goldberg, everybody asks me to make them thinner, or taller. You asked me to take out the price tag on the curtains.
+BARRY (laugh; look=cam; std=satire): I'd left it on! I was going to return them!
+BARRY (warm; look=cam; act=steeple): I'm going to tell you a secret. Almost everybody who's got a lot of money is still that person, somewhere. There's a fella in there with the receipt in his pocket. The ones who lose it all are the ones who forget about him.
+BARRY (dry; look=cam; std=satire): I kept the curtains. They've got a horse on them too. It's a theme.

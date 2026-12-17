@@ -1,0 +1,10 @@
+kind: tour
+title: A table for forty
+BARRY (warm; look=cam; std=satire): That's the dining table. It seats forty. I sit at that end.
+* beat 1.3
+BARRY (dry; look=cam; std=satire): It's a long way to the salt.
+BARRY (plain; look=cam; act=gesture; std=satire): I had them all here once. Forty of the richest people in the city. And nobody could hear anybody, so everybody talked to the person next to them about the person across from them. I learned a great deal about myself from the far end.
+BARRY (warm; look=cam; std=satire): And you know who had a good time? There's a kitchen through there. There's a little square table. Denise, and Carl, and two fellas from the caterers. They were playing cards. Somebody was laughing so hard they had to go and stand in the pantry.
+BARRY (tender; look=cam; std=satire): I went in there for a glass of water, and I stayed for an hour. I lost six dollars.
+* beat .9
+BARRY (warm; look=cam; act=steeple): Best six dollars I ever spent. You can write that down. Nobody ever wishes they'd had a bigger table. They wish they'd sat at the small one longer.

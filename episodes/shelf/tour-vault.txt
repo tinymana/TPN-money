@@ -1,0 +1,11 @@
+kind: tour
+title: We call it the drawer
+BARRY (warm; look=cam; act=grand; std=satire): Come with me. Mind the rug. The rug's older than Belgium. I want to show you the vault.
+BARRY (plain; look=cam; act=lean; std=satire): We don't say vault. It's vulgar. We say, the drawer. Denise says, sir, shall I put that in the drawer? And then forty tons of steel goes, mmmmmm.
+* sfx coins
+BARRY (warm; look=cam; std=satire): You know what's in it? Everybody thinks gold. It's mostly receipts. I've got a receipt in there for a horse I don't remember.
+BARRY (dry; look=cam; std=satire): There's a painting. I'm told it's very good. I've never seen it. It's in the vault. If I took it out to look at, it'd be worth less. So I own a picture of some ships, and I've got to take everybody's word for the ships.
+* beat 1.1
+BARRY (tender; look=cam; act=steeple; std=satire): I thought about that for a long time. I paid for something beautiful, and I put it in the dark, where it's safe from me.
+BARRY (warm; look=cam): You want to know something true? You can have a thing, or you can use a thing. And every so often, you ought to go down there, and make sure you've still got more of one than the other.
+BARRY (dry; look=cam; std=satire): I went down to look at the ships. Couldn't remember the number.

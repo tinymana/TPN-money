@@ -1,0 +1,19 @@
+kind: poor
+title: Account number 88888
+source: Wikipedia: Barings Bank | https://en.wikipedia.org/wiki/Barings_Bank
+source: Wikipedia: Nick Leeson | https://en.wikipedia.org/wiki/Nick_Leeson
+panel c = card | Barings Bank | Opened: 1762 | The problem: One trader, checking his own work | The account: 88888 | Lost: £827 million | Sold in 1995 for: £1
+BARRY (warm; look=cam; std=satire): I like an old bank. I like a door that's heavy for no reason.
+BARRY (plain; look=cam; std=fact): Barings was the oldest merchant bank in London. It opened in seventeen sixty-two. It helped the United States buy Louisiana.
+BARRY (plain; look=cam; act=lean; std=fact): And in the early nineteen nineties, it had a young trader in Singapore called Nick Leeson, and back in London, they thought he was a genius. He was making so much money.
+* beat .8
+BARRY (dry; look=cam; std=fact): He wasn't. He was losing it, and he was hiding it in an account. Number eight eight eight eight eight.
+* show c
+BARRY (plain; look=board; std=fact): And he could do it, because he did the trades, and he was also in charge of checking the trades. It was one man, marking his own homework.
+BARRY (plain; look=board; std=fact): In January of ninety-five he'd bet that the Japanese market would stay calm. Then there was the earthquake in Kobe, and it didn't. He bet bigger, to win it back.
+BARRY (grave; look=board; std=fact): By the end of February, he'd lost eight hundred and twenty-seven million pounds. That was more than the bank had.
+* hide
+BARRY (dry; look=cam; std=fact): Two hundred and thirty-three years. And it was sold to a Dutch company, for one pound.
+* sfx coins
+BARRY (warm; look=cam; act=steeple): So here's what it teaches you, and it isn't about trading. When somebody's doing far better than makes any sense, that's not when you stop asking questions. That's when you start.
+BARRY (dry; look=cam; std=satire): I asked Todd a question once. I haven't seen him since March.

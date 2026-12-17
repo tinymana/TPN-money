@@ -1,0 +1,16 @@
+kind: poor
+title: When genius ran out of money
+source: Federal Reserve History: Near Failure of Long-Term Capital Management | https://www.federalreservehistory.org/essays/ltcm-near-failure
+source: Wikipedia: Long-Term Capital Management | https://en.wikipedia.org/wiki/Long-Term_Capital_Management
+panel t = timeline | Long-Term Capital Management | 1994: Opens for business | 1997: Two partners win the Nobel Prize | Aug 1998: Russia defaults | Sep 1998: 14 firms put in $3.6 billion | 2000: Closed
+BARRY (warm; look=cam; act=glasses; std=satire): I only hire geniuses. They're terrible at lunch.
+BARRY (plain; look=cam; std=fact): Nineteen ninety-four. Some of the cleverest people on Wall Street open a fund, and they call it Long-Term Capital Management. And two of them have just about invented the math that everybody else is using. In ninety-seven, they win the Nobel Prize.
+* show t
+BARRY (plain; look=board; std=fact): They find tiny little differences in prices. Pennies. And to make pennies worth picking up, they borrow. For every dollar of their own, they borrowed about twenty-five more.
+BARRY (excited; look=board; act=rub; std=fact): And it works! For years!
+* beat .8
+BARRY (plain; look=board; std=fact): Then in August of nineteen ninety-eight, Russia says it isn't going to pay some of its debts. Everybody in the world gets scared on the same day, and all those little differences go the wrong way, together.
+BARRY (grave; look=board; std=fact): They lost more than four billion dollars in less than four months. They were so tangled up with everybody else that the Federal Reserve got fourteen banks in a room, and they put in three point six billion, to stop it taking the rest of them down.
+* hide
+BARRY (warm; look=cam; act=steeple): They weren't wrong about the math. They were wrong about how long they could be wrong. When you borrow, you don't just have to be right. You've got to still be standing there when you're right.
+BARRY (dry; look=cam; std=satire): I don't borrow. I've got a fella who worries about that for me. He's worried.

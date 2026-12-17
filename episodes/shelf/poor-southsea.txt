@@ -1,0 +1,18 @@
+kind: poor
+title: The South Sea Company
+source: Wikipedia: South Sea Company | https://en.wikipedia.org/wiki/South_Sea_Company
+source: Encyclopaedia Britannica: South Sea Bubble | https://www.britannica.com/event/South-Sea-Bubble
+panel t = timeline | Seventeen twenty | January: About £128 a share | June: Passing £700 | August: Around £1,000 | December: Back to about £130
+BARRY (grand; look=cam; std=satire): Poor Decisions! London! Wigs! I'd have looked tremendous.
+BARRY (plain; look=cam; std=fact): Seventeen twenty. There's a company called the South Sea Company. It's supposed to trade with South America. It hardly does. What it's really doing is taking over the government's debt, and selling shares in itself.
+* show t
+BARRY (plain; look=board; std=fact): In January, a share's about a hundred and twenty-eight pounds. And people start telling each other about it. Dukes. Shopkeepers. Everybody's cousin.
+BARRY (excited; look=board; act=grand; std=fact): By the summer it's around a thousand!
+* beat .9
+BARRY (dry; look=board; std=fact): And by December it's back where it started.
+* hide
+BARRY (plain; look=cam; std=fact): You know who lost money on it? Isaac Newton. The apple man. He invented half of physics, and he got in, and he got out with a nice profit, and then he watched his friends getting richer, and he went back in near the top.
+* beat 1
+BARRY (warm; look=cam; act=steeple): The smartest man in England. He could work out the moon. He couldn't sit still while the neighbors got rich.
+BARRY (warm; look=cam): That's not a story about stupid people. I want you to hear that. It's a story about how it feels, when everybody's in the pool but you.
+BARRY (dry; look=cam; act=tie; std=satire): I've got a pool. Nobody's ever in it. That's how I know it's a good one.

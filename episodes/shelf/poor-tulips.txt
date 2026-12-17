@@ -1,0 +1,20 @@
+kind: poor
+title: The flower that cost a house
+source: Wikipedia: Tulip mania | https://en.wikipedia.org/wiki/Tulip_mania
+panel t = timeline | Tulip mania | 1634: Outsiders start trading bulbs | 1636: Prices climb through the winter | Feb 1637: Buyers stop turning up | 2007: A historian checks the records
+panel c = card | What really happened | True: Prices shot up, then fell apart in days | True: Some bulbs were priced like houses | Doubtful: That it ruined the Dutch economy | Doubtful: That people drowned themselves over it
+BARRY (warm; look=cam; act=glasses; std=satire): Poor Decisions. I love this one. I bought a flower once. I was told it came with the florist.
+BARRY (plain; look=cam; std=fact): The Netherlands, the sixteen thirties. Everybody's doing well, and everybody wants a tulip. The streaky ones. And the prices start to go up.
+* show t
+BARRY (plain; look=board; std=fact): People weren't even trading flowers. It was winter. The flowers were underground. They were trading a promise of a flower. A piece of paper that said, in the spring, there'll be a tulip.
+BARRY (excited; look=board; std=fact): By the start of sixteen thirty-seven, a few of the rarest bulbs were priced like a good house on a canal.
+* beat .8
+BARRY (dry; look=board; std=fact): And then one day in February, there's an auction, and nobody bids.
+* sfx drop
+* beat 1.2
+BARRY (plain; look=board; std=fact): That's all it took. In a few days, the whole thing had gone.
+* show c
+BARRY (warm; look=board; std=fact): Now, you'll hear that it wrecked the whole country, and people threw themselves in canals. A historian named Anne Goldgar went and looked through the records, and she couldn't find them. Some people lost money. There were a lot of arguments. The country carried on.
+* hide
+BARRY (warm; look=cam; act=steeple): So there's two lessons. A thing can be worth whatever the next person will pay, right up until there isn't a next person. And the story about it gets bigger than it was. The story's the one part that never crashes.
+BARRY (dry; look=cam; act=dismiss; std=satire): I've got a tulip in the hall. It's fine. It just stands there, depreciating.

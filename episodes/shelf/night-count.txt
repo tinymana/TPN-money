@@ -1,0 +1,8 @@
+kind: night
+title: Why I count
+BARRY (whisper; look=cam; act=lean; std=satire): You can't sleep either. What is it? Is it the number?
+BARRY (tender; look=cam; act=steeple): There's always a number, isn't there? The rent. The bill you haven't opened. I've got one too. Mine's longer, but I lie there, and I do the same thing with it that you do. I go round, and round, and round.
+* beat 1.1
+BARRY (plain; look=cam): Somebody told me this, and it helps, so I'm giving it to you. You can't do arithmetic lying down. Your head won't have it. Everything's too big at three in the morning. So you get up. You write the number down, on paper. The real one. And next to it you write one thing. One. The first thing you're going to do about it when it's light.
+BARRY (warm; look=cam): And you leave it on the table. It's the table's problem till morning.
+BARRY (tender; look=city): It won't be smaller. But it'll be the size it is. At this time of night, that's a discount.

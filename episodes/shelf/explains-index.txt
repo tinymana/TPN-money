@@ -1,0 +1,11 @@
+kind: explains
+title: Buying the whole buffet
+panel c = compare | Picking v The whole list | What you buy: A few you like / A little of everything | If one goes bust: It hurts / You'll hardly notice | If one's a star: You're a genius / You own a bit of it | What it costs: Usually more / Usually less
+BARRY (plain; look=cam): Barry Explains. You keep hearing it. Index fund. What is it? It sounds like something at the back of a book.
+BARRY (warm; look=cam; act=gesture): You go to a buffet. You can stand there and work out which is the very best dish. You'll be there all day, and you'll be wrong about the shrimp. Or you take a small spoonful of everything, and you go and sit down.
+* show c full
+BARRY (plain; look=board): That's an index fund. Somebody's got a list. The five hundred biggest companies, say. And the fund buys a bit of all of them. If one falls over, it's one spoonful.
+BARRY (plain; look=board): And it's cheap, because there isn't a man in a tie up there deciding about the shrimp.
+* hide
+BARRY (plain; look=cam): It still goes down when everything goes down. I want to be clear. If the whole buffet's off, it's off. It doesn't keep you dry. It just means you're never the only one who's wet.
+BARRY (warm; look=cam; act=steeple; std=satire): I tell people that, and they say, so why have you got eleven fellas picking stocks, Barry? And I say, company.

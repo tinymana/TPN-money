@@ -1,0 +1,17 @@
+kind: poor
+title: A billion and three quarters, in ten minutes
+source: Wikipedia: Quibi | https://en.wikipedia.org/wiki/Quibi
+panel t = timeline | Quibi | 2018: Raises its first billion | Apr 2020: Opens | Oct 2020: Says it's closing | Dec 2020: Closed
+BARRY (warm; look=cam; std=satire): I've been in show business four minutes, and I've got notes.
+BARRY (plain; look=cam; std=fact): So there's this idea. Little television shows, ten minutes long, made for your phone. You watch them on the train. You watch them standing in line for coffee. It's called Quibi. Quick bites.
+BARRY (plain; look=cam; act=rub; std=fact): Two very famous executives. The biggest studios in Hollywood. They raised one and three quarter billion dollars.
+* show t
+BARRY (plain; look=board; std=fact): And it opened on the sixth of April, twenty twenty.
+* beat 1.4
+BARRY (dry; look=board; std=fact): Nobody was on a train.
+* beat .8
+BARRY (plain; look=board; std=fact): Everybody was at home. With a big television. And you couldn't watch it on the television. Not at first.
+BARRY (dry; look=board; std=fact): By the first of December, it was gone.
+* hide
+BARRY (warm; look=cam; act=steeple): They had bad luck. That's real. But I'll tell you what I'd have asked. Did anybody ever say, I wish this was on my phone and nowhere else? You can have the money, and the stars, and the timing. You've still got to have the somebody.
+BARRY (dry; look=cam; act=dismiss; std=satire): This show's an hour. It's on all day. You can't get away from it. That's the model.

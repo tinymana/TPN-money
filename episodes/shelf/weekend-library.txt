@@ -1,0 +1,9 @@
+kind: weekend
+title: They just let you have them
+BARRY (whisper; look=cam; act=lean; std=satire): I'm going to tell you something, and I don't want you to spread it around. There's a building downtown. It's full of books. And they let you take them.
+* beat 1
+BARRY (disbelief; look=cam; std=satire): I said, what's the catch? She said, you bring them back. I said, and then what? She said, and then you can have another one.
+BARRY (excited; look=cam; act=gesture; std=satire): I said, who's the money behind this? I want to meet them! And she said, it's you. It's taxes. I've been paying for this the whole time! I own this! So do you! We've got a library!
+BARRY (plain; look=cam; std=satire): I got a card. It's the only card I've got with my own name on it that I had to spell.
+BARRY (warm; look=cam; act=steeple): You want a hot tip? I'm not allowed to give hot tips. Here's one anyway. Half of what those fellas charge you two thousand dollars for at the hotel by the airport, it's in there. It's on the second floor. It's free, and nobody's trying to sell you the next one.
+BARRY (dry; look=cam; std=satire): I'm four days late with mine. I've been told it's a quarter. I've got my people looking into what a quarter is.

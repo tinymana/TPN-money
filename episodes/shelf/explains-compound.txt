@@ -1,0 +1,13 @@
+kind: explains
+title: Compound interest, and the snowball
+panel c = card | $100 at 7% a year, left alone | 10 years: $197 | 20 years: $387 | 30 years: $761 | 40 years: $1,497
+BARRY (warm; look=cam): Barry Explains. This is the one. If you only ever listen to me once, and I wouldn't blame you, it's this one.
+BARRY (plain; look=cam; act=gesture): You've got a hundred dollars, and it makes seven percent. At the end of the year, you've got a hundred and seven. Big deal. It's a coffee.
+BARRY (plain; look=cam; act=lean): But the next year, you're not getting seven percent of a hundred. You're getting it on a hundred and seven. The coffee's having its own little coffee.
+* show c
+BARRY (plain; look=board): Ten years, it's nearly doubled. Twenty years, three hundred and eighty-seven. Thirty, seven sixty-one. Forty years, it's nearly fifteen hundred dollars. And you did nothing. You put in a hundred dollars, and you went and had a life.
+BARRY (warm; look=board): And look where it happens. It's all at the end. The last ten years make more than the first thirty. That's why everybody tells the young people. It isn't nagging. It's arithmetic.
+* hide
+BARRY (stern; look=cam): Now turn it around. If you owe it, it does the same thing to you. It doesn't care whose side it's on.
+BARRY (plain; look=cam): And nobody promises you seven percent. Some years it's up, some years it's a hole in the ground. That's only an example. It's a nice round one.
+BARRY (dry; look=cam; std=satire): I had it explained to me with an actual snowball. In July. They had to fly it in.

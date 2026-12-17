@@ -1,0 +1,10 @@
+kind: night
+title: The first dollar I ever lost
+BARRY (tender; look=city; std=satire): It's quiet now. You can see the bridges. I like it when it's only us.
+BARRY (plain; look=cam; std=satire): Everybody wants to hear about the first dollar you ever made. I'll tell you about the first one I lost. I was nine. I lent it to a boy called Eddie. He said he'd pay me back on Friday, with a nickel on top.
+* beat 1
+BARRY (dry; look=cam; std=satire): It's been a lot of Fridays.
+BARRY (warm; look=cam; act=steeple; std=satire): And I was furious. I went to my father, and I said, he owes me a dollar and five cents. And my father said, no he doesn't. You've paid a dollar to find out about Eddie. That's cheap. Some people pay a great deal more to find out about Eddie, and they're fifty.
+* beat .9
+BARRY (tender; look=cam): I've thought about that my whole life. When it goes wrong, you did buy something. You might as well take it home.
+BARRY (warm; look=cam; std=satire): I looked him up. Eddie. He's a dentist, in Tampa. He's doing very well. I still haven't got my nickel.

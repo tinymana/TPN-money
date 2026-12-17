@@ -1,0 +1,21 @@
+# Puts the latest official numbers on the website every weekday evening, New York time. Costs nothing and needs no keys.
+name: Today's numbers
+on:
+  schedule: [{ cron: "40 22 * * 1-5" }]
+  workflow_dispatch:
+  push: { branches: [main], paths: [tools/site.py, show/markets.py, .github/workflows/numbers.yml] }
+permissions: { contents: write }
+concurrency: numbers
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/site.py numbers
+      - run: |
+          git config user.name "Goldberg's Billions"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/market.json
+          git diff --cached --quiet || (git commit -m "Today's numbers" && git pull --rebase && git push)

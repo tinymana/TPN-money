@@ -1,0 +1,12 @@
+kind: explains
+title: Inflation, with a sandwich
+panel c = card | A sandwich at 3% a year | Today: $10.00 | In 5 years: $11.59 | In 10 years: $13.44 | In 24 years: About $20
+BARRY (warm; look=cam; act=steeple): Barry Explains. Inflation. I'm going to do it with a sandwich, because it's nearly one o'clock.
+BARRY (plain; look=cam): You've got ten dollars. The sandwich is ten dollars. You're happy, the sandwich man's happy.
+BARRY (plain; look=cam): A year goes by. It's the same sandwich. Same bread. But it's ten dollars and thirty cents. The sandwich didn't get better. The dollar got a bit shorter.
+* show c
+BARRY (plain; look=board): That's three percent. It doesn't sound like a lot. Let it run ten years, it's thirteen forty-four. Let it run twenty-four years, and it's twenty dollars. It's doubled, and nobody touched the sandwich.
+BARRY (warm; look=board): There's a trick to that. Take seventy-two, and divide it by the percent. That's about how many years it takes to double. Seventy-two over three. Twenty-four.
+* hide
+BARRY (plain; look=cam): And that works on everything. Prices, savings, debts. So if your money's sitting still, and the sandwich is moving, you're the one going backwards.
+BARRY (dry; look=cam; std=satire): I asked what a sandwich costs, for this. They told me, and I laughed, and it went quiet. So now I buy the sandwiches.

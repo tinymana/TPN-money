@@ -1,0 +1,12 @@
+kind: explains
+title: What that card really costs
+panel c = card | $1,000 on a card at 24% a year | One day: About 66 cents | One month: About $20 | One year, untouched: About $268 | Pay $50 a month: Gone in about 26 months, and about $290 in interest
+BARRY (warm; look=cam): Barry Explains. This one's not about me. I haven't got a card. I've got a nod. This one's for you.
+BARRY (plain; look=cam): There's three letters on your credit card bill. A P R. It's how much it costs to borrow, over a year. So let's say it's twenty-four percent, and you owe a thousand dollars.
+* show c
+BARRY (plain; look=board): That's about sixty-six cents a day. That's nothing. That's how they get you. It's twenty dollars a month.
+BARRY (grave; look=board): And if you leave it alone for a year, it's two hundred and sixty-eight. It's more than twenty-four percent, because it charges you interest on the interest.
+BARRY (plain; look=board): If you pay fifty a month, you're free in a bit over two years, and it cost you about two hundred and ninety dollars for the privilege.
+* hide
+BARRY (warm; look=cam; act=lean): So here's the one thing worth knowing. If you pay the whole bill, every month, on most cards that number's zero. Same card. You've turned a loan into a coupon.
+BARRY (tender; look=cam): And if you can't, you're in very good company. It isn't a character flaw. It's twenty-four percent. There are nonprofit credit counselors who'll sit down with you. You don't need a stranger on the phone who wants a fee up front.

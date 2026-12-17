@@ -1,0 +1,13 @@
+kind: explains
+title: The raise that can't hurt you
+panel c = card | A made-up tax, to show how it works | First $10,000: Taxed at 10%, so $1,000 | The next $10,000: Taxed at 20%, so $2,000 | Earn $20,000: Pay $3,000, not $4,000 | Earn $1 more: Pay 20 cents more, not a fortune
+BARRY (plain; look=cam): Barry Explains. I'm going to fix something. Right now. People turn down a raise, because they say, it'll put me in a higher bracket.
+BARRY (stern; look=cam; act=shake): No! Sit down!
+* show c
+BARRY (plain; look=board): Here's a pretend tax, with nice numbers. The first ten thousand dollars gets taxed at ten percent. Anything over that, twenty.
+BARRY (plain; look=board): You make twenty thousand. You don't pay twenty percent on all of it. You pay ten on the first bit. That's a thousand. And twenty on the second bit. That's two thousand. So it's three.
+BARRY (warm; look=board): And if you earn one more dollar, they take twenty cents. Of that dollar. They don't go back and look at the others.
+* hide
+BARRY (plain; look=cam): It's buckets. You fill the first bucket, then it spills in the next one. Nobody empties the first bucket.
+BARRY (warm; look=cam): There are some benefits that really do stop when you earn more, and that's worth looking into. But the bracket? Take the raise.
+BARRY (dry; look=cam; std=satire): I asked what bracket I'm in. The room laughed. Then the room stopped laughing, and somebody shut the door.

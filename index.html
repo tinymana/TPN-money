@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goldberg’s Billions</title><meta name="description" content="Real money news from a ridiculous puppet billionaire. Live on The Puppet Network.">
+<meta property="og:title" content="Goldberg’s Billions"><meta property="og:description" content="Making sense of money. Mostly mine."><meta property="og:image" content="https://tinymana.github.io/TPN-money/site/share.jpg"><meta name="theme-color" content="#0b3a2b">
+<link rel="icon" href="site/icon.png"><link rel="preload" as="font" type="font/woff2" href="studio/fonts/limelight-latin-400-normal.woff2" crossorigin><link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the numbers</a>
+<header><a class="logo" href="./"><img src="studio/assets/logo.webp" width="1100" height="733" alt="Goldberg’s Billions"></a>
+  <nav aria-label="Sections"><a href="#board">The numbers</a><a href="#poor">Poor Decisions</a><a href="#explains">Barry Explains</a><a href="#ask">Ask Barry</a></nav>
+  <label class="sw"><span class="sr">Other TPN channels</span><select id="channels"><option value="">TPN channels</option></select></label></header>
+<div id="tape" hidden><div id="run"></div><button id="hold" aria-pressed="false">Stop the tape</button></div>
+<main>
+  <section id="live"><div class="deco" id="screen"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCI9K4DGdmTJX9vSfUr18tlA&amp;autoplay=1&amp;mute=1" title="The Puppet Network, live" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="hi"><h1>Making sense of money. Mostly mine.</h1><p>Billion Barry Goldberg reads the financial news from a penthouse he calls the small one. The numbers are real. The man isn’t.</p><div class="row"><a class="btn full" href="https://www.youtube.com/@watchtpn/live">Watch on YouTube</a><a class="btn" href="studio/?demo">Try a sample show</a></div></div></section>
+
+  <section id="board"><div class="top"><h2>The numbers</h2><p id="made"></p></div><div class="two"><figure id="chart"><figcaption id="cap" aria-live="polite"></figcaption><svg id="plot" viewBox="0 0 800 380" role="img"></svg><p class="small" id="from"></p></figure><div id="rows"></div></div></section>
+
+  <section id="rate"><img src="site/bell.webp" width="1300" height="732" loading="lazy" alt="Billion Barry Goldberg about to hit an enormous gold bell with a gavel"><div><h2>What’s that in Barry?</h2><p>Type what something costs, and find out how long it would take him to notice.</p><label for="price">Price in dollars</label><input id="price" inputmode="decimal" value="640"><p id="barry" role="status"></p><p class="small">This part’s a joke. Barry’s income is made up, like Barry.</p></div></section>
+
+  <section id="poor"><div class="top"><h2>Poor Decisions</h2><p>Money went in. It didn’t come out. All of these really happened.</p></div><ol id="file"></ol></section>
+
+  <section id="explains"><div class="top"><h2>Barry Explains</h2><p>He drops the act for a minute, and it turns out he does know how it works.</p></div>
+    <div class="sums"><form id="snow"><h3>The snowball</h3><label>You put in, each month<input name="m" type="range" min="5" max="1000" step="5" value="50"><output></output></label><label>For this many years<input name="y" type="range" min="1" max="45" value="30"><output></output></label><label>It grows, each year<input name="r" type="range" min="0" max="10" step="0.5" value="6"><output></output></label><p class="ans" role="status"></p><p class="small">Real growth is bumpy, it can go backward, and prices go up too. This is only the sum.</p></form>
+      <form id="card"><h3>The card</h3><label>You owe<input name="b" type="range" min="100" max="15000" step="100" value="1000"><output></output></label><label>The yearly rate<input name="r" type="range" min="5" max="36" step="0.5" value="24"><output></output></label><label>You pay, each month<input name="p" type="range" min="10" max="1000" step="5" value="50"><output></output></label><p class="ans" role="status"></p><p class="small">Counting interest once a month, with nothing new put on the card.</p></form></div>
+    <div id="talks"></div></section>
+
+  <section id="ask"><div><h2>Ask Barry</h2><p>What’s a bond? Why’s everything more expensive? How many yachts is too many? He’ll explain anything. He won’t tell you what to buy.</p>
+    <form id="form"><label for="an">First name, if you like</label><input id="an" maxlength="40" autocomplete="off"><label for="aq">Your question</label><textarea id="aq" maxlength="220" rows="3" required></textarea><div class="row"><button class="btn full" id="send">Copy it and open the live chat</button></div><p id="said" role="status"></p><p class="small" id="how">He takes questions in the YouTube live chat while he’s on. Paste yours there. It starts with !ask so he can find it.</p></form>
+    <p class="care"><b>If money’s frightening you:</b> talk to a person, not a puppet. In the US, <a href="https://www.nfcc.org">nfcc.org</a> has nonprofit credit counselors. In a crisis, call or text <a href="tel:988">988</a>. Elsewhere, <a href="https://findahelpline.com">findahelpline.com</a> lists free lines by country.</p></div><img src="site/champagne.webp" width="1300" height="732" loading="lazy" alt="Barry crying into a fistful of dollar bills beside a glass of champagne"></section>
+</main>
+<footer><p><b>Goldberg’s Billions is entertainment. It isn’t financial advice.</b> Barry’s a puppet, and so is his money. The market numbers come from the US Treasury, the Federal Reserve, the Energy Information Administration, the Bureau of Labor Statistics and the European Central Bank, and each one shows its date. They can be late or revised, so don’t trade on them.</p><p>A <a href="https://www.thepuppet.network">Puppet Network</a> show by Tiny Mana Studios. Barry isn’t based on anybody real.</p></footer>
+<script src="site/site.js" type="module"></script>
+</body>
+</html>

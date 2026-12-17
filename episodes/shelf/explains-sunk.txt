@@ -1,0 +1,10 @@
+kind: explains
+title: Get out of the theater
+BARRY (warm; look=cam; act=gesture): Barry Explains. You've bought a ticket to a show. It's forty dollars. You sit down, the curtain goes up, and it's terrible.
+* beat .7
+BARRY (laugh; look=cam): I mean terrible. There's a song about a spoon.
+BARRY (plain; look=cam): Do you leave? Most people stay. And you ask them why, and they say, I paid forty dollars.
+BARRY (plain; look=cam; act=lean): But the forty dollars is gone. It's gone if you stay. It's gone if you go. You can't get it back by suffering. The only question left is, do you want to lose the forty dollars, or do you want to lose the forty dollars and the evening?
+BARRY (warm; look=cam; act=steeple): That's a sunk cost. It's the money you've already spent, that's still telling you what to do. Companies do it with billions. Governments do it with bridges. People do it with careers, and with boyfriends.
+BARRY (plain; look=cam): So you ask yourself one thing. If I hadn't already put all this in, would I start today? If it's no, get your coat.
+BARRY (dry; look=cam; std=satire): I stayed for that show. I owned the theater. I'm still not over the spoon.

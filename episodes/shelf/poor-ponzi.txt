@@ -1,0 +1,15 @@
+kind: poor
+title: The man who was Ponzi
+source: Wikipedia: Charles Ponzi | https://en.wikipedia.org/wiki/Charles_Ponzi
+source: US Securities and Exchange Commission: Ponzi Schemes | https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme
+panel c = card | How it works | Step one: Promise something wonderful | Step two: Pay the first people with the second people's money | Step three: Let the first people tell their friends | The end: There's always a last person
+BARRY (plain; look=cam): You've heard people say it's a Ponzi scheme. He was a fella. He had a hat.
+BARRY (plain; look=cam; std=fact): Boston, nineteen twenty. Charles Ponzi says, give me your money, and in forty-five days I'll give you back half as much again.
+BARRY (excited; look=cam; std=fact): Fifty percent! In forty-five days! And he paid! People came out of there with cash in their hands, and told their brothers-in-law!
+BARRY (plain; look=cam; std=fact): He said he was doing it with postage coupons. You buy them cheap in one country, and you cash them in another one. It sounded clever. A newspaper worked it out. There'd have had to be a hundred and sixty million of those coupons. There were about twenty-seven thousand in the whole world.
+* show c
+BARRY (plain; look=board; std=fact): He was paying the old people with the new people's money. That's all it ever was.
+BARRY (grave; look=board; std=fact): By August it was over. It took down six banks. Most people got back less than thirty cents on the dollar.
+* hide
+BARRY (warm; look=cam; act=lean): So what do you look for? It's always the same. It's high, and it's steady, and there's no risk. You can have one of those. Once in a long while, you can have two. Anybody who offers you all three has brought a hat.
+BARRY (tender; look=cam): And if it's happened to you, you're not a fool. You trusted somebody. That's supposed to be a good thing to do. Report it. You might be the one who stops the next one.

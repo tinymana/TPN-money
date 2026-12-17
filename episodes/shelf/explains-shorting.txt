@@ -1,0 +1,12 @@
+kind: explains
+title: Betting against the umbrella
+panel t = timeline | Selling something you haven't got | Monday: Borrow an umbrella from Phil | Monday: Sell it for $20 | Friday: Buy one back for $12 | Friday: Return it to Phil. Keep $8 | Or: It rains, and umbrellas are $90
+BARRY (plain; look=cam; act=glasses): Barry Explains. Short selling. Selling something you don't own. It sounds like a crime. It isn't. I had it checked.
+* show t full
+BARRY (plain; look=board): It's a sunny Monday. Umbrellas are twenty dollars, and you think that's silly. So you borrow one from Phil. You sell it. Twenty dollars in your pocket.
+BARRY (warm; look=board): Friday comes. Still sunny. Nobody wants umbrellas. They're twelve. You buy one, you give it back to Phil, and you've made eight dollars, and Phil's got an umbrella.
+* beat .7
+BARRY (stern; look=board): Or it rains. And now they're ninety. And Phil wants his umbrella.
+* hide
+BARRY (plain; look=cam; act=lean): You see the problem? If you buy something, the worst that can happen is it goes to nothing. You lose what you put in. But if you've borrowed an umbrella, there isn't any limit on what an umbrella can cost. It can rain forever.
+BARRY (warm; look=cam; act=steeple): That's why they shout on television. It isn't the people who bought. It's the people who owe Phil.

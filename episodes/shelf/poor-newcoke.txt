@@ -1,0 +1,16 @@
+kind: poor
+title: Ninety-nine years, and then
+source: Wikipedia: New Coke | https://en.wikipedia.org/wiki/New_Coke
+source: The Coca-Cola Company: New Coke, the most memorable marketing blunder ever? | https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever
+panel n = number | 79 days | That's how long the old Coca-Cola was gone
+BARRY (plain; look=cam; std=fact): Nineteen eighty-five. Coca-Cola's ninety-nine years old. It's the best-known drink on earth. And somebody at the company says, let's change it.
+BARRY (disbelief; look=cam; std=satire): I had a man like that. He works for Pepsi now. I sent him.
+BARRY (plain; look=cam; act=gesture; std=fact): And they weren't fools. They did tests! They gave something like two hundred thousand people a sip of each one, and most of them liked the new one better. It was sweeter. So on the twenty-third of April, they switched.
+* beat .7
+BARRY (excited; look=cam; std=fact): And people lost their minds! They phoned. They wrote letters. They filled up their basements with the old stuff.
+* show n full
+BARRY (plain; look=board; std=fact): Seventy-nine days later, it came back.
+* hide
+BARRY (warm; look=cam; act=steeple): Here's what they got wrong. They asked, which one tastes better? They never asked, how would you feel if we took the other one away? That isn't a taste question. That's a marriage question.
+BARRY (dry; look=cam; std=fact): And the old one came back, and it sold better than ever. Some people think they did it on purpose. The company's president said they weren't that dumb, and they weren't that smart.
+BARRY (warm; look=cam; act=rub; std=satire): I'd like that on my building.

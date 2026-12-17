@@ -1,0 +1,11 @@
+kind: weekend
+title: Barry goes to a supermarket
+BARRY (excited; look=cam; std=satire): I've been somewhere! Sit down! I've been to a supermarket!
+BARRY (disbelief; look=cam; act=gesture; std=satire): Nobody told me! You just walk in! There isn't a list! There's no list at the door! And it's all just out, it's on shelves, and you pick it up yourself, with your hands!
+BARRY (plain; look=cam; std=satire): And there's a room full of cheese. And I said to the boy, who's this for? And he said, anybody. I nearly wept.
+* beat .9
+BARRY (dry; look=cam; std=satire): I stood in front of the cereal for forty minutes. There's one with marshmallows in it. For breakfast. In the same box. What a country.
+BARRY (plain; look=cam; act=count; std=satire): And then at the end, there's a machine, and you do it yourself, and it talks to you. It said, unexpected item in the bagging area. And I said, that's what they called me at boarding school.
+* sfx rimshot
+BARRY (warm; look=cam; act=steeple): But here's what I learned, and I bet you knew it. There's a little number on the shelf, under the price. It's how much it costs per ounce. The big box isn't always the cheap one. They're counting on you not to look down. I look down now. I look down for a living.
+BARRY (warm; look=cam; std=satire): I got cheese. I carried it home myself. Well. To the car.

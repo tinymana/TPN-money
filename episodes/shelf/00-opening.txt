@@ -1,0 +1,5 @@
+kind: opening
+title: Goldberg's Billions
+BARRY (grand; look=cam): He's rich.
+BARRY (grand; look=cam): He's loud.
+BARRY (grand; look=cam): He's Billion Barry Goldberg!

@@ -1,0 +1,10 @@
+kind: weekend
+title: They sell things on the grass
+BARRY (warm; look=cam; std=satire): You'll never guess what I saw from the car. People put their things on the lawn. And other people come and buy them. On purpose!
+BARRY (disbelief; look=cam; std=satire): I said to Carl, have they been evicted? He said, no, sir, it's a yard sale. I said, how much for the yard?
+* beat .7
+BARRY (plain; look=cam; act=gesture; std=satire): So I got out. And there's a lamp. And the lady says, it's five dollars. And I said, I'll take it. And everybody looked at me. And Carl said, very quietly, sir, you're supposed to say three.
+BARRY (laugh; look=cam; std=satire): I've bought eleven companies! Nobody ever told me you could say three!
+BARRY (plain; look=cam; std=satire): So I said three. She said four. I've never been so happy. I've closed deals with four hundred lawyers in the room, and I've never had that feeling.
+BARRY (warm; look=cam; act=steeple): You can ask. That's all it is. The worst they can say is five. People are frightened to ask. They'll ask for a smaller fork, and they won't ask for a smaller bill. Call them up. Say, is that the best you can do? It's a free sentence.
+BARRY (tender; look=cam; std=satire): It's a terrible lamp. I've put it by the bed.

@@ -1,0 +1,16 @@
+kind: poor
+title: Iced tea, but make it blockchain
+source: Wikipedia: Long Blockchain Corp. | https://en.wikipedia.org/wiki/Long_Blockchain_Corp.
+panel c = card | One very good week | Before: The Long Island Iced Tea Corp. | After: Long Blockchain Corp. | The share price: Up as much as 380% in a day | Blockchains owned: None
+BARRY (dry; look=cam; act=tie; std=satire): I changed my name once. I added Billion. It tested well.
+BARRY (plain; look=cam; std=fact): December, twenty seventeen. Everybody's talking about Bitcoin. And there's a little company on Long Island that makes iced tea. And lemonade. It isn't having a great year.
+* beat .6
+* show c
+BARRY (whisper; look=board; std=fact): So they change the name. They go from the Long Island Iced Tea Corp, to the Long Blockchain Corp.
+BARRY (excited; look=board; std=fact): And the share price goes up as much as three hundred and eighty percent! In one day! For the same iced tea!
+* beat 1.1
+BARRY (dry; look=board; std=fact): They didn't have a blockchain. They said they were going to look into it.
+* hide
+BARRY (plain; look=cam; std=fact): The Nasdaq threw them off the exchange the next year, and later on, the SEC came by to ask who'd known about the new name before everybody else did.
+BARRY (warm; look=cam; act=steeple): When a whole lot of people want to buy a word, somebody's going to sell them the word. So when you hear the exciting word, do what my mother did at the fish market. Look past the sign. Look at the fish.
+BARRY (warm; look=cam; std=satire): I'd like to announce that this is now Goldberg's Artificial Intelligence. How'm I doing?

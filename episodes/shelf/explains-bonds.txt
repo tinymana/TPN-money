@@ -1,0 +1,11 @@
+kind: explains
+title: A bond is a favor
+panel c = card | A bond | You're: The bank, for once | You lend: $1,000 | You get: A bit of interest every year | At the end: Your $1,000 back, if they can pay | If rates go up: Your old bond's worth less today
+BARRY (plain; look=cam; act=steeple): Barry Explains. Bonds. People's eyes go funny. Stay with me. It's just a favor, with paperwork.
+* show c
+BARRY (plain; look=board): Somebody needs money. Could be the government, could be a company. You lend them a thousand dollars. They say, thank you, we'll pay you fifty dollars a year for your trouble, and in ten years you get your thousand back. That's a bond. That's the entire thing.
+BARRY (plain; look=board): Here's the bit that gets everybody. Say you've got that bond, and it's paying fifty. And next year, the new ones are paying sixty. Who wants yours? Nobody. Not for a thousand. So you'd have to let it go for less.
+BARRY (warm; look=board): So when interest rates go up, old bonds go down. When rates go down, old bonds go up. It's a seesaw. That's all they're shouting about on the other channels. It's a seesaw.
+* hide
+BARRY (warm; look=cam): And if you just sit there till the end, you get your thousand back, as long as they're good for it. And that's the real question. It isn't what's it paying. It's who'd you lend it to.
+BARRY (dry; look=cam; std=satire): I lent Todd forty thousand dollars. That isn't a bond. That's a gift with a story.

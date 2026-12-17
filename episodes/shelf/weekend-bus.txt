@@ -1,0 +1,10 @@
+kind: weekend
+title: The bus
+BARRY (plain; look=cam; act=lean; std=satire): Phil told me something this week, and I haven't been the same since. I've always thought a bus was a kind of plane.
+* beat 1.2
+BARRY (disbelief; look=cam; std=satire): It's a room! It's a room with windows, and it goes along, and anybody can get in it! You don't have to know anybody!
+BARRY (excited; look=cam; std=satire): And it comes back! Every twelve minutes! I've got a car, and it only comes when I ring! This one comes whether you ring or not! That's better service!
+BARRY (dry; look=cam; std=satire): I said, what does it cost? He told me. I said, a month? He said, a ride. I had to have some water.
+BARRY (warm; look=cam; act=gesture; std=satire): So I went. I sat next to a woman with a cake on her lap. She didn't know who I was. She said, mind the cake. I minded the cake for nineteen blocks. I've had less responsibility on the board of an airline.
+BARRY (warm; look=cam; act=steeple): I'll tell you what I worked out, sitting there. The most expensive thing about a car is the part you don't look at. It's sitting still most of the day, and you're paying for it to sit. If you've got a bus, you're renting the bit you use.
+BARRY (tender; look=cam; std=satire): I got off when she got off. I didn't know where I was. It was a nice cake.

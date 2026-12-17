@@ -1,0 +1,11 @@
+kind: explains
+title: The boring money
+panel c = card | A cushion | What it's for: The car, the tooth, the job | How much: Many people aim for 3 to 6 months of what they spend | Where: Somewhere dull you can get at | Where not: Anywhere exciting | Starting size: Whatever you can. It counts
+BARRY (warm; look=cam; act=steeple): Barry Explains. This is the least exciting thing I'll ever say, and I once read out a lease.
+* show c
+BARRY (plain; look=board): Before anything clever, there's the cushion. It's money that sits there being boring. It isn't an investment. It's a mattress. It's for when the car goes, or the tooth goes, or the job goes.
+BARRY (plain; look=board): People who do this for a living often say three to six months of what you spend. I know. It sounds like the moon. So nobody starts there. You start with one car repair. Then you've got one car repair's worth of sleeping at night.
+BARRY (warm; look=board): And it should be somewhere dull. If you find yourself checking on it, it's in the wrong place.
+* hide
+BARRY (tender; look=cam): It's not about being rich. I know rich people who'd be flat on their back if a check came a week late. It's about the phone ringing, and you not being frightened of it.
+BARRY (dry; look=cam; act=tie; std=satire): I've got a cushion. It's silk. It's a different thing. Denise explained it to me.

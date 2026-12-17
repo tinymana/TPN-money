@@ -1,0 +1,10 @@
+kind: weekend
+title: Some assembly required
+BARRY (warm; look=cam; std=satire): I bought a bookcase. It came flat. I thought it'd been in an accident.
+BARRY (plain; look=cam; std=satire): I opened the box, and there's planks in there, and a little bag of metal, and a drawing of a man who's very calm. I said, where's the bookcase? Denise said, you're looking at it. You have to make it. I said, I paid them!
+* beat .8
+BARRY (disbelief; look=cam; act=count; std=satire): There were nineteen steps. I got to step four, and I'd made a chair. By step eleven I'd fired the drawing.
+BARRY (warm; look=cam; std=satire): And then I finished it! It took me the whole of Saturday! It leans! It's the first thing I ever made that wasn't a phone call!
+BARRY (tender; look=cam; act=steeple): And I love it. I've got a desk in the other room that belonged to a king, and I walk right past it. I go and look at my bookcase.
+BARRY (warm; look=cam): There's a name for that, you know. People value a thing more when they've put it together themselves. It's true. And it's worth remembering when you're selling your house. Nobody else was there on the Saturday.
+BARRY (dry; look=cam; std=satire): It hasn't got any books on it. I don't want to push my luck.

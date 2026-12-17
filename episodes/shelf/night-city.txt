@@ -1,0 +1,8 @@
+kind: night
+title: What's still open
+BARRY (tender; look=city; std=satire): Look at that. All those windows. There's somebody in every one that's lit.
+BARRY (plain; look=city; std=satire): I used to look at that and think, I could own that. That one, and that one. It's a game I played. It's how I got to sleep.
+* beat 1
+BARRY (tender; look=cam; act=lean; std=satire): Now I look at it, and I think, who's that? What are they doing up? There's one over there that goes on at four, every morning. I've decided he's a baker. I've decided he's called Frank. If he's an accountant, I don't want to know.
+BARRY (warm; look=cam; act=steeple): You know, when the markets shut here, they're getting up in Tokyo. Then it's Hong Kong, and then London, and then it's us again. It never actually stops. There's always somebody, somewhere, buying bread.
+BARRY (tender; look=cam): People say money never sleeps. It does. It's people who don't. Go on. Go to bed. It'll all be there in the morning. It's very patient.

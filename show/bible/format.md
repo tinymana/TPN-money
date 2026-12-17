@@ -1,0 +1,6 @@
+HOW TO FILL IN THE SCRIPT
+- lines, in order. who barry is speech: one to four short sentences a line. mood is how it's said. look is where he looks: cam (the viewer), board (the graphic), city (the window), watch, ceiling. act is optional business: grand (both arms), rub (his hands together), steeple (fingers), glasses, watch, tie, toast, weep, bell, dismiss, lean, gesture, point, shrug, shake, nod, count, wave, glance, sigh, laugh.
+- std: fact for anything true about the world, satire for Barry and his opinions, empty for explaining.
+- who do is a cue between lines, with empty text. do show, arg card0, card1, timeline or number (add a space and full to fill the screen). do hide takes it down. do beat, arg 0.6 to 2.0, is a silence, and it goes right after the funny part. do sfx, arg register, bell, pop, clink, coins, drop, wah or rimshot. At most two sounds.
+- cards: up to three, each with a title and two to six rows of label and value. timeline: three to seven entries. number: one figure worth filling the screen. Everything on a graphic is a fact, so it has to be in the FACTS. For Barry Explains it can be a worked example, and it has to say it's an example.
+- remember: one plain sentence about Barry's life that the show should keep, or empty. gags: the running jokes you used.

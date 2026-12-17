@@ -1,0 +1,9 @@
+kind: tour
+title: The three yachts
+BARRY (grand; look=cam; act=grand; std=satire): I want to talk about the boats. There are three. I didn't mean to. They come in.
+BARRY (plain; look=cam; act=count; std=satire): There's Liquid Asset. That's the big one. There's Second Mortgage, that's the fast one. And there's Her Lawyer's. I don't go on that one.
+* sfx rimshot
+BARRY (dry; look=cam; std=satire): You know what a boat is? It's a hole in the water, and there's a man standing next to it, and he's got a clipboard.
+BARRY (plain; look=cam; act=gesture; std=satire): I said to Carl, what does it cost to run? He said, sir, about a tenth of what you paid for it. I said, that isn't so bad. He said, every year. I sat down on the boat. That cost me four hundred dollars.
+BARRY (warm; look=cam; act=steeple): And there's something in that for everybody, I'm serious. Nobody ever buys the price. You buy the price, and then you buy the keeping. It's true for a boat. It's true for a car, and a house, and a dog. Before you ask, can I afford it, ask, can I afford it on an ordinary Wednesday, four years from now?
+BARRY (dry; look=cam; act=dismiss; std=satire): I'm selling one of them. I won't say which. It knows.
