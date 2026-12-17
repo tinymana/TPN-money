@@ -6,7 +6,7 @@ Free, official, and fine to show in public: the US Treasury, the Federal Reserve
 With a free CoinMarketCap key: crypto. With a Twelve Data key on a plan that allows public display: stock prices. Without those keys the show doesn't mention either one's price."""
 import calendar, csv, datetime as dt, html, io, json, os, re, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from .settings import control_key
-UA = "Tiny Mana Studios TPN-money tinymana@users.noreply.github.com"; FETCH = [None]                                       # the tests put a stand-in for the internet here
+UA = "Tiny Mana Studios (thepuppet.network) " + os.environ.get("CONTACT_EMAIL", "").strip(); UA = UA.strip(); FETCH = [None]                                       # the tests put a stand-in for the internet here
 def get(url, kind="text", headers=None, most=12_000_000):
     if FETCH[0]: return FETCH[0](url, kind)
     r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity", **(headers or {})})
@@ -121,7 +121,7 @@ class Board:
 
     FEEDS = [("NPR", "https://feeds.npr.org/1006/rss.xml"), ("Deutsche Welle", "https://rss.dw.com/rdf/rss-en-bus"), ("The Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"), ("The SEC", "https://www.sec.gov/news/pressreleases.rss"), ("The European Central Bank", "https://www.ecb.europa.eu/rss/press.html")]
     # nothing here is ever a punchline: deaths, courts, politics and people's private lives are left to TPN News
-    NOT = re.compile(r"\b(?:kill\w*|dead|die[sd]?|death\w*|murder\w*|shoot\w*|shot|war|attack\w*|terror\w*|hostage\w*|suicid\w*|abus\w*|rape\w*|assault\w*|earthquake|flood\w*|crash(?:es|ed)? (?:kill|into)|Trump\w*|Biden|Harris|Vance|Republican\w*|Democrat\w*|election\w*|Congress|senator\w*|Gaza|Israel\w*|Palestin\w*|Ukrain\w*|Russia\w*|abortion|immigra\w*|lawsuit\w*|sue[sd]?|charged|guilty|fraud|indict\w*|obituar\w*|layoffs?|laid off|job cuts?|strike|cancer|famine|hunger|poverty|homeless\w*)\b", re.I)
+    NOT = re.compile(r"\b(?:kill\w*|dead|die[sd]?|death\w*|murder\w*|shoot\w*|shot|war|attack\w*|terror\w*|hostage\w*|suicid\w*|abus\w*|rape\w*|assault\w*|earthquake|flood\w*|crash(?:es|ed)? (?:kill|into)|Trump\w*|Biden|Harris|Vance|Republican\w*|Democrat\w*|election\w*|Congress\w*|senat\w*|senator\w*|hearing|lawmaker\w*|White House|president(?:ial)?|minister\w*|secretary|Lutnick|Bessent|Powell|Warsh|parliament\w*|protest\w*|enforcement action|former employee|prohibition|settle[sd]?|penalt\w+|tariff\w*|sanction\w*|Gaza|Israel\w*|Palestin\w*|Ukrain\w*|Russia\w*|abortion|immigra\w*|lawsuit\w*|sue[sd]?|charged|guilty|fraud|indict\w*|obituar\w*|layoffs?|laid off|job cuts?|strike|cancer|famine|hunger|poverty|homeless\w*)\b", re.I)
     def headlines(s):
         L, bad = [], []
         for who, u in s.FEEDS:
